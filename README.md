@@ -1,7 +1,7 @@
 # TME 441 Milestone 3: Object Manipulation
 
-**Team:** Team 8 [Doody Cycle]
-**Members:** [Dani Cortez], [Diandra Rodriguez], [Mitchell Thornton]
+**Team:** Team 8 - Doody Cycle
+**Members:** Dani Cortez, Diandra Rodriguez, Mitchell Thornton
 
 ## Solution
 Our robot finds a 3" cardboard cube placed 5-50 cm in front of it, picks it up,
